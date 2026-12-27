@@ -63,7 +63,7 @@ const destroy = async (req, res) => {
             .json({ error: "This block does not belong to this user" });
     }
 
-    await block.delete();
+    await block.deleteOne();
 
     return res.status(200).json(block);
 };
